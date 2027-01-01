@@ -112,6 +112,7 @@
     }
 
     function getBet() {
+      if (points < 1) resetPoints();
       let value;
       do {
         value = parseInt(prompt(`Enter points to play (you have ${points}):`));

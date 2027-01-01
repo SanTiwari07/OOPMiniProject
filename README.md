@@ -1,132 +1,56 @@
-# 🎮 Number-Based Mini Game Suite in C++
+<p align="center">
+  <img src="docs/images/banner.webp" width="100%" alt="C++ Mini Games: four small games that keep your score. A question mark, a mine, a die and a coin.">
+</p>
 
-A C++ console-based mini game suite that features three exciting games based on numbers and logic. This project is ideal for beginners who are learning C++ fundamentals, especially in file handling, random number generation, and control structures.
+<h1 align="center">C++ Mini Games</h1>
 
-# 🧠 About the Project
+<p align="center">
+  <strong>Four small games that share one score.</strong><br>
+  Our object-oriented programming mini project, for the terminal and the browser.
+</p>
 
-This mini-project contains a collection of three simple yet entertaining games:
+<p align="center">
+  <a href="https://santiwari07.github.io/OOPMiniProject/"><img src="https://img.shields.io/badge/Play_now-b03a72?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Play now"></a>
+</p>
 
-### Number Guesser  
+You start with 1,000 points and choose how many to risk. Guess well and they grow. Guess badly and you find out why it is called a game of chance.
 
-The system generates a random number between 1 and 100. The player has 8 attempts to guess the number. After each guess, the program gives a hint whether the number is too high or too low.
+<p align="center">
+  <img src="docs/images/web-version.webp" width="100%" alt="Game World web page with Number Guesser, Minesweeper, Play Point and Coin Flip, and 1,000 points">
+</p>
 
-### Minesweeper 4x4A simplified version of the Minesweeper game on a 4x4 grid.  
+## The games
 
-Players choose coordinates to reveal. If they hit a mine, the game ends. The game uses arrays and randomness to place mines.
+| Game | What you do | What it pays |
+|---|---|---|
+| **Number Guesser** | Find a number from 0 to 100 in 8 tries | 10 times your points on the first try, less with each miss |
+| **Minesweeper 4x4** | Open squares and avoid up to 5 mines | 1.75 points for each safe square, and 10 for leaving in time |
+| **Play Point** | Guess the total of three dice | 5 times for exact, 2 times if you are one off. Three or more off loses double |
+| **Coin Flip** | Call heads or tails | 2 times for a win |
 
-### Play Point (Dice Game)  
+## In the terminal
 
-Simulates rolling two dice. The player guesses the total sum before the roll. Correct guesses earn points, incorrect guesses lose points. A simple game of luck and probability!
+<p align="center">
+  <img src="docs/images/output.webp" width="86%" alt="Terminal: Asha bets 100 points on a total of 10, the dice show 5, 2 and 5, and the score stays at 1,000">
+</p>
 
-### Coin Filp  
+Each game is a class that inherits from a shared `user` class, which holds the player's name and bet. The terminal version saves your score by name and offers to continue from it next time.
 
-User guesses either heads or tails (1 or 2), a random result determines win/loss and Matching guess wins the bet amount; wrong guess loses it.
+The five `OOP_Code_version` files show how it grew. [Version 4](OOP_Code_version_4.cpp) is the finished one.
 
+## Good to know
 
+- Use a single word as your name in the terminal version. A name with a space breaks the saved score file.
+- The browser version does not save your points.
 
-# 🛠️ Features
+## Made by
 
-🎲 4 fun mini-games in one program
+Sanskar Tiwari, Saai Khamkar and Siddhant Patil.
 
-📂 Score saving using file handling (score.txt) and player's story (data_player.txt)
-
-🫮 Random number generation using rand()
-
-🛡️ Input validation and basic error handling
-
-📋 Clean and readable menu system
-
-🧰 Modular code structure with reusable functions
-
-
-# 🚀 How to Run the Project
-
-🔧 Prerequisites
-
-A C++ compiler (like g++, clang, or any IDE like Code::Blocks / Visual Studio / Dev C++)
-
-Basic understanding of how to compile and run C++ programs
-
-# 🧾 Compile and Run (Using Command Line)
-
-g++ main.cpp -o game
-./game
-
-💡 Or, if using an IDE:
-
-Open the main.cpp file.
-
-Build and run the project.
-
-# 📸 Demo
-
-========= Welcome to the Number Game Suite =========    
-Choose a game:  
-  
-0. Exit  
-1. Number Guesser  
-2. Minesweeper 4x4  
-3. Play Point (Dice Game)  
-4. coin filp
-     
-Enter your choice: _
-
-# 🧑‍💻 Concepts Used
-
-This project demonstrates the following C++ concepts:
-
-Input/output (cin, cout)
-
-Conditional statements (if, else)
-
-Loops (for, while)
-
-Arrays
-
-Functions
-
-File handling (ofstream, ifstream)
-
-Random number generation (rand(), srand())
-
-Header inclusion and modular coding
-
-# 📈 Score System
-
-Your score is stored in a file (score.txt) and updates after each game session:
-
-🎯 Number Guesser: +10 points for correct guess
-
-💣 Minesweeper: +5 points for each safe coordinate
-
-🎲 Play Point: +10 for correct dice sum, -5 for wrong guess
-
-# 📌 Future Improvements
-
-Add difficulty levels
-
-Use classes and object-oriented programming
-
-Implement colored UI using platform-specific libraries
-
-Add leaderboard feature
-
-Store date and time of each game session
-
-# 🤝 Contributing
-
-Pull requests are welcome! If you'd like to improve or add new features to the game suite, feel free to fork the repo and submit your suggestions.
-
-# ✍️ Author
-
-Made with 💻 and ❤️ by -
-
-**Sanskar Tiwari**
-
-**Saai Khamkar**
-
-**Siddhant Patil**
+This project is finished and archived. Thank you for stopping by.
 
 ## Licence
 
 © 2026 Sanskar Tiwari, Saai Khamkar and Siddhant Patil. All rights reserved. You may view this project, but you need our written permission to use any part of it. See [LICENSE](LICENSE).
+
+<p align="center"><sub><b>C++ Mini Games</b> · <a href="https://santiwari07.github.io">More projects by Sanskar Tiwari</a></sub></p>

@@ -126,3 +126,7 @@ Made with 💻 and ❤️ by -
 **Saai Khamkar**
 
 **Siddhant Patil**
+
+## Licence
+
+© 2026 Sanskar Tiwari, Saai Khamkar and Siddhant Patil. All rights reserved. You may view this project, but you need our written permission to use any part of it. See [LICENSE](LICENSE).
